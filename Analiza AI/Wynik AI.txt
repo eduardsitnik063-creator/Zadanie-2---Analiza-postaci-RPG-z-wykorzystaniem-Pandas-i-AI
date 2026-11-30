@@ -1,0 +1,78 @@
+Wyniki przekazane:
+
+
+      postac     klasa  atak  obrona  wygrane
+0   Rycerz A  Wojownik    70      90        6
+1   Rycerz B  Wojownik    75      85        7
+2   Rycerz C  Wojownik    65      95        5
+3      Mag A       Mag    95      35        8
+4      Mag B       Mag   100      30        7
+5      Mag C       Mag    90      40        6
+6  Lucznik A   Lucznik    85      50        7
+7  Lucznik B   Lucznik    82      55        6
+8  Lucznik C   Lucznik    88      45        8
+0     Rycerz A
+1     Rycerz B
+2     Rycerz C
+3        Mag A
+4        Mag B
+5        Mag C
+6    Lucznik A
+7    Lucznik B
+8    Lucznik C
+Name: postac, dtype: object
+83.33333333333333
+8
+86.66666666666667
+      postac     klasa  atak  obrona  wygrane
+1   Rycerz B  Wojownik    75      85        7
+3      Mag A       Mag    95      35        8
+4      Mag B       Mag   100      30        7
+6  Lucznik A   Lucznik    85      50        7
+8  Lucznik C   Lucznik    88      45        8
+      postac     klasa  atak  obrona  wygrane
+0   Rycerz A  Wojownik   100      90        6
+4      Mag B       Mag   100      30        7
+3      Mag A       Mag    95      35        8
+5      Mag C       Mag    90      40        6
+8  Lucznik C   Lucznik    88      45        8
+6  Lucznik A   Lucznik    85      50        7
+7  Lucznik B   Lucznik    82      55        6
+1   Rycerz B  Wojownik    75      85        7
+2   Rycerz C  Wojownik    65      95        5
+klasa
+Lucznik     85.0
+Mag         95.0
+Wojownik    80.0
+Name: atak, dtype: float64
+91.66666666666667
+
+
+Pytanie zadane:
+
+Która klasa postaci wydaje się najsilniejsza i dlaczego?
+
+
+Odpowiedż AI:
+
+Najsilniejszą klasą postaci wydaje się Mag, ponieważ ma najwyższą średnią wartość ataku wynoszącą 95 punktów.
+Porównanie średniego ataku poszczególnych klas:
+Mag: 95 punktów.
+Łucznik: 85 punktów.
+Wojownik: 80 punktów.
+Dodatkowo magowie osiągają wysoką liczbę wygranych (średnio 7 na 8 możliwych w przedstawionych danych).
+Wniosek: Mag wydaje się najsilniejszą klasą pod względem siły ataku i skuteczności w walce. Wojownicy mają natomiast najwyższą obronę, dlatego są bardziej wytrzymali. Łucznicy zajmują pozycję pośrednią.
+
+
+Propozycji AI:
+
+Proponuję zmniejszyć atak magów z 95 do 85 punktów (średnio).
+Dzięki temu magowie nie będą mieli aż tak dużej przewagi ofensywnej nad łucznikami (85 punktów) i wojownikami (80 punktów).
+Uzasadnienie: Zmiana poprawi balans gry, ponieważ magowie nadal będą silni w ataku, ale pozostałe klasy będą miały większą szansę na zwycięstwo.
+
+
+Moje zdanie:
+
+Ja zgadzam się z CzatemGPT o zmianie ataki magów z 95 do 85 punktów (średnio).
+Ponieważ oni naprawdę bardzo potężni od łuczników i wojowników.
+Zmiana tej funkcji naprawdę zabalansuje grę.
